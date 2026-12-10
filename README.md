@@ -39,6 +39,4 @@ Com o mesmo limiar, o FMR fica estável entre os grupos, mas o FNMR do grupo C �
 
 ## Autora
 
-Fernanda Neiva Mesquita. [Lattes](https://lattes.cnpq.br/3639678638834402)
-# demo-equidade-biometria
-Demo: métricas de equidade demográfica (FMR/FNMR por grupo) em verificação facial, com dados sintéticos
+Fernanda Neiva Mesquita · [Lattes](https://lattes.cnpq.br/3639678638834402) · [ORCID](https://orcid.org/0000-0003-2010-4088) · [Google Scholar](https://scholar.google.com/citations?user=2c6z45QAAAAJ) · [LinkedIn](https://www.linkedin.com/in/fernanda-neiva-mesquita-13133122b)
